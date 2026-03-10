@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <option name="USE_RELEASE_OPTION" value="false" />
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="algorithum" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="17" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="algorithum" options="-extdirs E:\workspace\algorithum\algorithum/WebContent/WEB-INF/lib -bootclasspath &quot;D:\Program Files\Java\jdk-17.0.4/jre/lib/rt.jar;D:\Program Files\Java\jdk-17.0.4/lib/ext/jfxrt.jar&quot;" />
+    </option>
+  </component>
+</project>
