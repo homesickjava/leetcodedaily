@@ -33,7 +33,7 @@ public class Class924 {
         return min;
     }
 
-    //°ÑµÚk¸öÒÆµô
+    //remove kth element in initial
     public static int dfs(List<Integer>[] p, int k, List<Integer> initial, int rest, boolean visited[]) {
         List<Integer> list = p[k];
         for (int m : list) {
